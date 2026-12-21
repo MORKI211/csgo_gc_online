@@ -164,5 +164,8 @@ jobs:
               --notes "$SHA" \
               --target "$SHA"
 
+
+          dfdfdfdfdf
+
             gh release upload "$TAG" --repo "$REPO" "${files[@]}" --clobber
           fi
